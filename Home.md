@@ -1,1 +1,1 @@
-Welcome to the aws-analytics-js wiki!
+Blog Analytics
